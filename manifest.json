@@ -1,0 +1,37 @@
+{
+  "business": "Salon Orozco",
+  "vertical": "beauty",
+  "category": "Hair salon",
+  "city": "Chandler AZ",
+  "slug": "salon-orozco",
+  "art_direction": "Blush rose beauty studio; soft serif + clean body",
+  "theme_key": "blush-rose",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#2A1A22",
+    "paper": "#FFF7FA",
+    "accent": "#D4537E",
+    "secondary": "#E8B4C8"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(480) 590-1386",
+    "address": "3125 S Alma School Rd Ste 4, Chandler AZ 85248",
+    "email": "salonorozco13@gmail.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
